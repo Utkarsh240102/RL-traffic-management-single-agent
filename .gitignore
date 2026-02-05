@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# PyTorch
+*.pth
+*.pt
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific - keep structure but ignore generated files
+checkpoints/*.pth
+models/*.pth
+results/*.png
+logs/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep directory structure
+!checkpoints/.gitkeep
+!models/.gitkeep
+!results/.gitkeep
+!logs/.gitkeep

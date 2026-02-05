@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Vehicle Routes for 4-Way Intersection -->
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+
+    <!-- Vehicle Type Definition -->
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5.0" minGap="2.5" maxSpeed="13.89"/>
+
+    <!-- Routes: Each direction to opposite direction -->
+    <route id="route_N2S" edges="N2J1 J12S"/>
+    <route id="route_S2N" edges="S2J1 J12N"/>
+    <route id="route_E2W" edges="E2J1 J12W"/>
+    <route id="route_W2E" edges="W2J1 J12E"/>
+
+    <!-- Traffic Flows (matching Poisson arrival rates) -->
+    <!-- North: 0.3 vehicles/sec = 1080 vehicles/hour -->
+    <flow id="flow_N2S" type="car" route="route_N2S" begin="0" end="2500" probability="0.3"/>
+    
+    <!-- South: 0.3 vehicles/sec = 1080 vehicles/hour -->
+    <flow id="flow_S2N" type="car" route="route_S2N" begin="0" end="2500" probability="0.3"/>
+    
+    <!-- East: 0.2 vehicles/sec = 720 vehicles/hour -->
+    <flow id="flow_E2W" type="car" route="route_E2W" begin="0" end="2500" probability="0.2"/>
+    
+    <!-- West: 0.2 vehicles/sec = 720 vehicles/hour -->
+    <flow id="flow_W2E" type="car" route="route_W2E" begin="0" end="2500" probability="0.2"/>
+
+</routes>
